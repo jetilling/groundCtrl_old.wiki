@@ -22,7 +22,7 @@ _NOTE: This Setup assumes you have Docker installed on your computer. If you do 
 8) Compile the front end: `docker-compose exec app npm run dev` This will run and compile whatever can be found in `webpack.mix.js` Currently we're only mixing react. Then compile the Elm files: `elm make resources/elm/main.elm --output public/js/main.js` (This assumes you have Elm 0.19 installed)
 **NOTE:** On Windows, you will need to use PowerShell or Cmd instead of GitBash (winpty capable terminal required).
 
-9) You should be good to go! Open up `localhost:8080` and you should see the app. 
+9) You should be good to go! Open up `localhost:8080/register` and you should see the app. 
 
 ### Starting Up and Shutting Down
 
